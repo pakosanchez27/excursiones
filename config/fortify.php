@@ -144,11 +144,9 @@ return [
     */
 
     'features' => [
-        Features::resetPasswords(),
         Features::twoFactorAuthentication([
             'confirm' => true,
-            'confirmPassword' => false,
-            // 'window' => 0
+            'confirmPassword' => true,
         ]),
     ],
 
