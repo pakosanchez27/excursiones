@@ -64,3 +64,22 @@ select:focus[data-flux-control] {
 /* \[:where(&)\]:size-4 {
     @apply size-4;
 } */
+
+
+@theme {
+    --color-brand-50: #f0f5fa;
+    --color-brand-100: #dce8f2;
+    --color-brand-200: #bed4e5;
+    --color-brand-300: #94b5ce;
+    --color-brand-400: #6494b6;
+    --color-brand-500: #44769c;
+    --color-brand-600: #345e80;
+    --color-brand-700: #284b68;
+    --color-brand-800: #173b57;
+    --color-brand-900: #142d46;
+    --color-brand-950: #0a1b2c;
+}
+
+[x-cloak] {
+    display: none !important;
+}
